@@ -1,0 +1,5 @@
+{
+  "name": "SECRETARIA",
+  "description": "Um dashboard inteligente que analisa dados de planilhas (Excel/CSV) e utiliza a IA Gemini para gerar insights estratégicos automáticos sobre o seu negócio.",
+  "requestFramePermissions": []
+}
